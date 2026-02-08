@@ -1,0 +1,15 @@
+{
+  "name": "ProBuildBuddy",
+  "tagline": "Expert team assembly for your OpenClaw projects",
+  "problem": "Difficulty finding skilled remote OpenClaw developers",
+  "features": [
+    "Automated employee matching",
+    "Personalized onboarding",
+    "Ongoing project management"
+  ],
+  "tech": "JavaScript/ Node.js",
+  "files": [
+    "index.js",
+    "config.json"
+  ]
+}

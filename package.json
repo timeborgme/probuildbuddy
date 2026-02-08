@@ -1,0 +1,11 @@
+{
+  "name": "probuildbuddy",
+  "version": "0.1.0",
+  "description": "Expert team assembly for your OpenClaw projects",
+  "type": "module",
+  "scripts": {
+    "start": "node src/bot.js",
+    "dev": "node --watch src/bot.js"
+  },
+  "dependencies": {}
+}
